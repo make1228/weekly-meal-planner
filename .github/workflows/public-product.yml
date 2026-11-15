@@ -1,5 +1,6 @@
 name: Public product validation
 on:
+  workflow_dispatch:
   push:
     branches: [public/uid-cross-platform]
   pull_request:
@@ -30,7 +31,8 @@ jobs:
       - run: npm run build:public
       - run: npm run test:public
   ios:
-    if: github.event_name != 'pull_request' || github.head_ref != 'public/uid-cross-platform'
+    # macOS 計費是 Linux 的 10 倍，只在手動執行（Actions → Run workflow）時才編譯 iOS
+    if: github.event_name == 'workflow_dispatch'
     runs-on: macos-latest
     timeout-minutes: 40
     steps:
