@@ -136,3 +136,9 @@
 .catalog-en,.recipe-en{margin:0;color:#6b7363;font-size:.85rem}
 /* Zach Choi 版不連線家庭共用雲端，隱藏共用餐桌列；資料存在此瀏覽器，可用「匯出備份」。 */
 .cloud-panel{display:none}
+/* Zach Choi 原影片（Instagram 官方嵌入） */
+.ig-embed{margin:14px 0 18px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.ig-embed iframe{width:100%;max-width:400px;height:640px;border:1px solid #e4e6dc;border-radius:14px;background:#fff}
+.ig-link{font-size:.85rem}
+.meal-meta .ig-card-link{font-size:inherit;margin-left:0;white-space:nowrap;text-decoration:none;color:#4f6a4e;font-weight:600}
+@media (max-width:600px){.ig-embed iframe{height:600px}}
