@@ -94,3 +94,7 @@ recipe-guides/ 保存逐道內容與共用技法。cooking-text.js 把明確食�
 完整版不改原有料理 ID、食材數量、時間上限、200 道數量或菜單格式；既有本週／下週菜單、已煮標記和雲端同步契約延用。
 
 驗證包含：全部 200 道內容與數量 token 檢查、成人／兒童／小食量換算、碎肉與整塊肉熟度、蒸蛋液體比例、每階段油脂分配、菜單保存回歸，以及桌面和手機版面人工檢視。
+
+## Zach Choi 版
+
+`zach/` 資料夾是本網站的複製版，食譜改用 Zach Choi（@zachchoi）Instagram 的 47 道食譜，網址為 `/weekly-meal-planner/zach/`。資料只存在瀏覽器，不連線家庭共用雲端；每週更新步驟見 [zach/ZACH_UPDATE.md](zach/ZACH_UPDATE.md)。
