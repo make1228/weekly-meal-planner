@@ -7,7 +7,7 @@ const range=weekOf=>`${md(weekOf)}–${md(addDays(weekOf,6))}`;
 function recipeList(ids){
  const items=ids.map(id=>byId.get(id)).filter(Boolean);
  if(!items.length)return '';
- return '<ul class="zach-update-list">'+items.map(r=>`<li><span class="zach-update-title">${esc(r.title)}</span><span class="zach-update-en">${esc(r.titleEn||'')}</span><a href="${esc(r.source.url)}" target="_blank" rel="noopener noreferrer">原貼文</a></li>`).join('')+'</ul>';
+ return '<ul class="zach-update-list">'+items.map(r=>`<li><span class="zach-update-title">${esc(r.title)}</span><span class="zach-update-en">${esc(r.titleEn||'')}</span><button type="button" class="ig-card-link" data-ig-code="${esc(r.source.code)}" data-ig-title="${esc(r.title)}">▶ IG 影片</button></li>`).join('')+'</ul>';
 }
 function entryBody(entry){
  if(entry.kind==='initial')return `<p>${esc(entry.note||'')}</p><details><summary>看全部 ${entry.added.length} 道</summary>${recipeList(entry.added)}</details>`;

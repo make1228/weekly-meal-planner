@@ -14,6 +14,6 @@ export function renderCookingGuide(meal){
 }
 export function renderCookingSource(meal){
  const recipe=meal?recipeById(meal.recipeId):null,url=recipe?.source?.url;
- return '<p class="recipe-source">來源：'+esc(recipe?.source?.label||'Zach Choi（@zachchoi）Instagram 食譜')+(url?'・<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">看原貼文</a>':'')+'。由 Claude 翻譯成繁體中文、換算公制約略值；食材表已依本餐大人、小孩與食量換算，步驟內的用量為原食譜份量，溫度與時間不按比例縮減。熟度參考：'+
+ return '<p class="recipe-source">來源：'+esc(recipe?.source?.label||'Zach Choi（@zachchoi）Instagram 食譜')+(recipe?.source?.code?'・<button type="button" class="ig-card-link" data-ig-code="'+esc(recipe.source.code)+'" data-ig-title="'+esc(recipe.title)+'">▶ IG 影片</button>':'')+'。由 Claude 翻譯成繁體中文、換算公制約略值；食材表已依本餐大人、小孩與食量換算，步驟內的用量為原食譜份量，溫度與時間不按比例縮減。熟度參考：'+
  COOKING_REFERENCES.map(ref=>'<a href="'+esc(ref.url)+'" target="_blank" rel="noopener noreferrer">'+esc(ref.label)+'</a>').join('・')+'。</p>';
 }

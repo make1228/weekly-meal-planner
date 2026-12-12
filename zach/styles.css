@@ -142,3 +142,11 @@
 .ig-link{font-size:.85rem}
 .meal-meta .ig-card-link{font-size:inherit;margin-left:0;white-space:nowrap;text-decoration:none;color:#4f6a4e;font-weight:600}
 @media (max-width:600px){.ig-embed iframe{height:600px}}
+button.ig-card-link{background:none;border:0;padding:0;cursor:pointer;font:inherit;color:#4f6a4e;font-weight:600}
+.video-dialog{border:0;border-radius:18px;padding:14px;width:min(440px,94vw);max-height:94vh;background:#fffdf6}
+.video-dialog::backdrop{background:rgba(30,40,32,.55)}
+.video-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.video-head h2{flex:1;margin:0;font-size:1rem}
+.video-close{border:1px solid #dfe3d5;background:#fff;border-radius:50%;width:34px;height:34px;font-size:20px;line-height:1;cursor:pointer}
+.video-dialog .ig-embed{margin:0}
+.video-dialog .ig-embed iframe{height:min(680px,80vh)}
