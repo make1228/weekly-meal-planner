@@ -462,9 +462,617 @@ export const ZACH_DATA = {
    "name": "炸油或煎用油",
    "unit": "ml",
    "category": "調味與其他"
+  },
+  {
+   "id": "adobo-seasoning",
+   "name": "Adobo 綜合調味粉",
+   "unit": "g",
+   "category": "香料"
+  },
+  {
+   "id": "mustard-powder",
+   "name": "芥末粉",
+   "unit": "g",
+   "category": "香料"
+  },
+  {
+   "id": "hoagie-roll",
+   "name": "潛艇堡麵包",
+   "unit": "個",
+   "category": "主食與麵包"
+  },
+  {
+   "id": "mascarpone",
+   "name": "馬斯卡彭起司",
+   "unit": "g",
+   "category": "乳製品與起司"
+  },
+  {
+   "id": "pepper-jack",
+   "name": "胡椒傑克起司（Pepper Jack）",
+   "unit": "g",
+   "category": "乳製品與起司"
+  },
+  {
+   "id": "smoked-gouda",
+   "name": "煙燻高達起司",
+   "unit": "g",
+   "category": "乳製品與起司"
+  },
+  {
+   "id": "cocoa-powder",
+   "name": "無糖可可粉",
+   "unit": "g",
+   "category": "烘焙與粉類"
+  },
+  {
+   "id": "brownie-mix",
+   "name": "布朗尼預拌粉（約 460–520 g）",
+   "unit": "盒",
+   "category": "烘焙與粉類"
+  },
+  {
+   "id": "oreo",
+   "name": "Oreo 夾心餅乾",
+   "unit": "片",
+   "category": "烘焙與粉類"
+  },
+  {
+   "id": "reeses-cup",
+   "name": "Reese’s 花生醬巧克力杯（一般尺寸）",
+   "unit": "個",
+   "category": "烘焙與粉類"
+  },
+  {
+   "id": "espresso",
+   "name": "濃縮咖啡（或深焙黑咖啡）",
+   "unit": "ml",
+   "category": "調味與其他"
+  },
+  {
+   "id": "turtle-chips",
+   "name": "好麗友烏龜玉米脆片（巧克力吉拿棒口味，家庭號）",
+   "unit": "包",
+   "category": "調味與其他"
   }
  ],
  "recipes": [
+  {
+   "id": "zc-chopped-cheese",
+   "code": "DhGUbADIizw",
+   "title": "紐約街角切碎起司牛肉堡",
+   "titleEn": "Chopped Cheese Sandwich",
+   "cuisine": "美式",
+   "protein": "牛肉",
+   "minutes": 30,
+   "servings": 2,
+   "starch": "low",
+   "equipment": "IH 爐",
+   "tag": "",
+   "info": "備料 15 分｜烹調 15 分｜2 份三明治",
+   "ingredientGroups": [
+    {
+     "name": "街角辣美乃滋",
+     "items": [
+      "美乃滋 3 大匙（約 42 g）",
+      "是拉差辣椒醬 1 大匙（或 Valentina／Cholula 辣醬）",
+      "新鮮萊姆汁 1/2 小匙",
+      "Adobo 調味粉 少許"
+     ]
+    },
+    {
+     "name": "牛肉與起司",
+     "items": [
+      "牛肩肉絞肉 1 lb（約 454 g）",
+      "中型黃洋蔥 1 顆，切細丁",
+      "中性油 1 大匙（芥花油或蔬菜油）",
+      "猶太鹽 1 小匙、黑胡椒 1/2 小匙",
+      "蒜粉 1 小匙、Adobo 調味粉 1 小匙",
+      "美式起司片 4 片"
+     ]
+    },
+    {
+     "name": "組合",
+     "items": [
+      "軟潛艇堡麵包 2 個",
+      "美生菜絲 1 cup",
+      "中型羅馬番茄 2 顆，切薄片"
+     ]
+    }
+   ],
+   "steps": [
+    "美乃滋、是拉差、萊姆汁與少許 Adobo 拌勻成辣美乃滋，備用。",
+    "麵包剖面朝下放在乾鍋上烘 30–60 秒至微金黃。兩面內側抹辣美乃滋，底片鋪上生菜絲與番茄片。",
+    "鑄鐵鍋或煎台中大火熱油，洋蔥丁炒 3–4 分鐘至軟化透明，推到一旁。",
+    "絞肉分成兩團各約 227 g 放上熱鍋，撒鹽、胡椒、蒜粉與 Adobo 後壓扁，不要翻動煎 2–3 分鐘至深褐色。",
+    "翻面，把洋蔥撥到肉上，用兩支金屬鍋鏟把肉和洋蔥剁成一口大小的碎塊，再煎 2–3 分鐘至沒有粉紅色。",
+    "肉分成兩堆，各蓋 2 片起司，轉小火加蓋 45–60 秒至融化，再輕輕把起司拌進牛肉。",
+    "把起司牛肉舀進麵包、合起，用鋁箔或烘焙紙包緊悶 1 分鐘，斜切上桌。"
+   ],
+   "notes": [],
+   "items": [
+    [
+     "ground-beef",
+     454
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "frying-oil",
+     15
+    ],
+    [
+     "salt",
+     4
+    ],
+    [
+     "pepper",
+     1.2
+    ],
+    [
+     "garlic-powder",
+     3
+    ],
+    [
+     "adobo-seasoning",
+     3.5
+    ],
+    [
+     "american-cheese",
+     4
+    ],
+    [
+     "hoagie-roll",
+     2
+    ],
+    [
+     "lettuce",
+     70
+    ],
+    [
+     "tomato",
+     200
+    ],
+    [
+     "mayo",
+     42
+    ],
+    [
+     "sriracha",
+     15
+    ],
+    [
+     "lime",
+     0.1
+    ]
+   ],
+   "addedAt": "2026-12-19"
+  },
+  {
+   "id": "zc-turtle-chips-tiramisu-cups",
+   "code": "DhDxiyyoE2j",
+   "title": "巧克力吉拿棒烏龜脆片提拉米蘇杯",
+   "titleEn": "Choco Churros Turtle Chips Tiramisu Cups",
+   "cuisine": "西式",
+   "protein": "甜點",
+   "minutes": 15,
+   "servings": 4,
+   "starch": "low",
+   "equipment": "電動攪拌器（免開火）",
+   "tag": "做好立即享用",
+   "info": "備料 15 分｜免烹調｜4 杯",
+   "ingredientGroups": [
+    {
+     "name": "馬斯卡彭奶霜",
+     "items": [
+      "冰馬斯卡彭起司 8 oz（約 227 g）",
+      "冰動物性鮮奶油 1 cup（240 ml）",
+      "糖粉 1/3 cup（約 40 g）",
+      "純香草精 1 小匙（5 ml）",
+      "猶太鹽 1/8 小匙"
+     ]
+    },
+    {
+     "name": "咖啡與可可層",
+     "items": [
+      "濃縮咖啡或深焙咖啡 1/2 cup（120 ml），放涼",
+      "無糖荷蘭式可可粉 2 大匙",
+      "肉桂粉 1/2 小匙"
+     ]
+    },
+    {
+     "name": "主角",
+     "items": [
+      "好麗友烏龜玉米脆片（巧克力吉拿棒口味）家庭號 1 包，保持完整"
+     ]
+    }
+   ],
+   "steps": [
+    "冰過的碗中放入冰鮮奶油、糖粉、香草精與鹽，中高速打到濕性發泡；加入冰馬斯卡彭再打 30–45 秒，至濃稠滑順、可擠花，裝入擠花袋。",
+    "放涼的咖啡倒進小量杯或擠瓶。可可粉與肉桂粉放進細篩拌勻，準備撒粉用。",
+    "四個透明杯底各擠約 2.5 cm 厚的奶霜，輕輕淋 1–2 小匙咖啡，不要積成一灘。",
+    "每杯沿杯壁內側直立貼 4–5 片完整脆片、紋路朝外，中間再放 2–3 片。",
+    "擠上第二層奶霜，再淋少許咖啡，撒上大量肉桂可可粉。每杯斜插 2–3 片脆片，立刻上桌。"
+   ],
+   "notes": [
+    "原貼文為好麗友（Orion）合作廣告。"
+   ],
+   "items": [
+    [
+     "mascarpone",
+     227
+    ],
+    [
+     "cream",
+     240
+    ],
+    [
+     "powdered-sugar",
+     40
+    ],
+    [
+     "vanilla",
+     5
+    ],
+    [
+     "salt",
+     0.5
+    ],
+    [
+     "espresso",
+     120
+    ],
+    [
+     "cocoa-powder",
+     12
+    ],
+    [
+     "cinnamon",
+     1.3
+    ],
+    [
+     "turtle-chips",
+     1
+    ]
+   ],
+   "addedAt": "2026-12-19"
+  },
+  {
+   "id": "zc-hot-honey-mac-cheese",
+   "code": "DhBdXKoo3B-",
+   "title": "辣蜂蜜炸雞焗烤起司通心粉",
+   "titleEn": "Hot Honey Mac & Cheese",
+   "cuisine": "美式",
+   "protein": "雞肉",
+   "minutes": 60,
+   "servings": 7,
+   "starch": "pasta",
+   "equipment": "IH 爐＋蒸烤爐",
+   "tag": "",
+   "info": "備料 25 分｜烹調 35 分｜6–8 人",
+   "ingredientGroups": [
+    {
+     "name": "辣蜂蜜炸雞",
+     "items": [
+      "去骨去皮雞腿肉 1 1/2 lb（約 680 g），切塊",
+      "白脫牛奶 1/3 cup（80 ml）",
+      "猶太鹽 1 1/2 小匙、蒜粉 1 小匙",
+      "安丘辣椒粉 1 小匙（或煙燻紅椒粉）",
+      "洋蔥粉 1/2 小匙、黑胡椒 1/2 小匙、卡宴辣椒粉 1/4 小匙",
+      "中筋麵粉 1 cup（約 125 g）＋玉米澱粉 1/4 cup（約 32 g）",
+      "炸油（花生油、芥花油或蔬菜油）",
+      "辣蜂蜜 1/3 cup（約 113 g）＋奶油 1 大匙＋蘋果醋 1 小匙"
+     ]
+    },
+    {
+     "name": "起司通心粉",
+     "items": [
+      "螺旋通心粉（cavatappi）1 lb（約 454 g）",
+      "胡椒傑克起司 1 lb（約 454 g），現刨",
+      "白切達起司（濃味）3/4 lb（約 340 g），現刨",
+      "煙燻高達起司 3/4 lb（約 340 g），現刨",
+      "奶油 4 大匙＋中筋麵粉 4 大匙",
+      "溫全脂牛奶 3 cups（720 ml）＋鮮奶油 1/2 cup（120 ml）",
+      "蒜粉 1 小匙、芥末粉 3/4 小匙",
+      "煙燻紅椒粉、鹽、黑胡椒各 1/2 小匙"
+     ]
+    },
+    {
+     "name": "表層",
+     "items": [
+      "麵包粉 1/2 cup＋融化奶油 1 大匙",
+      "帕瑪森起司粉 1/4 cup＋細香蔥末 2 大匙"
+     ]
+    }
+   ],
+   "steps": [
+    "炸雞用香料混勻；一半與雞肉、白脫牛奶拌勻。剩下的香料拌進麵粉與玉米澱粉，加 1 大匙白脫牛奶抓成粗粒。雞肉裹粉後放網架靜置 5 分鐘。",
+    "烤箱預熱 175°C，9×13 吋（約 23×33 cm）烤盤抹奶油。三種起司混合後分成兩碗。通心粉煮到比彈牙少 2 分鐘，瀝乾。",
+    "中火把 4 大匙奶油煮到焦香（約 3 分鐘），加入醬汁香料拌 20 秒，再拌入麵粉炒 2 分鐘。",
+    "慢慢拌入溫牛奶與鮮奶油，微滾 3–4 分鐘至濃稠。轉小火，拌入一半起司至滑順，再拌入通心粉。",
+    "烤盤中依序鋪一半通心粉、剩餘起司的 1/4、其餘通心粉、剩下的起司，表面撒奶油麵包粉、帕瑪森與香蔥，烤 22–25 分鐘至冒泡。",
+    "炸油加熱到 185°C，雞肉分批炸 3–4 分鐘至金黃、中心達 74°C，放網架瀝油。",
+    "辣蜂蜜、1 大匙奶油與醋一起加熱，倒入炸雞拌勻，堆在通心粉上，撒香蔥上桌。"
+   ],
+   "notes": [],
+   "items": [
+    [
+     "chicken",
+     680
+    ],
+    [
+     "buttermilk",
+     95
+    ],
+    [
+     "salt",
+     9
+    ],
+    [
+     "garlic-powder",
+     6
+    ],
+    [
+     "chili-powder",
+     3.5
+    ],
+    [
+     "onion-powder",
+     1.5
+    ],
+    [
+     "pepper",
+     2.5
+    ],
+    [
+     "paprika",
+     1.2
+    ],
+    [
+     "flour",
+     155
+    ],
+    [
+     "cornstarch",
+     32
+    ],
+    [
+     "frying-oil",
+     1000
+    ],
+    [
+     "honey",
+     113
+    ],
+    [
+     "butter",
+     84
+    ],
+    [
+     "vinegar",
+     5
+    ],
+    [
+     "pasta",
+     454
+    ],
+    [
+     "pepper-jack",
+     454
+    ],
+    [
+     "cheddar",
+     340
+    ],
+    [
+     "smoked-gouda",
+     340
+    ],
+    [
+     "milk",
+     720
+    ],
+    [
+     "cream",
+     120
+    ],
+    [
+     "mustard-powder",
+     2
+    ],
+    [
+     "panko",
+     30
+    ],
+    [
+     "parmesan",
+     25
+    ],
+    [
+     "scallion",
+     6
+    ]
+   ],
+   "addedAt": "2026-12-19"
+  },
+  {
+   "id": "zc-hot-honey-mozzarella-sticks",
+   "code": "Dg-4jCvSFsp",
+   "title": "辣蜂蜜炸莫札瑞拉起司條",
+   "titleEn": "Hot Honey Mozzarella Cheese Sticks",
+   "cuisine": "美式",
+   "protein": "乳酪",
+   "minutes": 25,
+   "servings": 3,
+   "starch": "low",
+   "equipment": "IH 爐",
+   "tag": "需冷凍 15–30 分鐘",
+   "info": "備料 15 分（另冷凍 15–30 分）｜烹調 10 分｜6 條",
+   "ingredientGroups": [
+    {
+     "name": "起司條與裹粉",
+     "items": [
+      "低水分莫札瑞拉起司磚 3 塊（每塊 8 oz，約 227 g），縱向對切成 6 條粗條",
+      "中筋麵粉 1 cup（約 125 g）",
+      "大雞蛋 3 顆，打散（不夠再加）",
+      "日式麵包粉 2 cups（約 120 g）",
+      "蒜粉、洋蔥粉、煙燻紅椒粉各 1 小匙",
+      "卡宴辣椒粉 1/2 小匙、黑胡椒 1/2 小匙、鹽 1/4 小匙",
+      "中性炸油"
+     ]
+    },
+    {
+     "name": "辣蜂蜜醬",
+     "items": [
+      "無鹽奶油 1/4 cup（約 56 g）",
+      "蒜末 2 大匙",
+      "紅糖 1 大匙",
+      "蜂蜜 1/3 cup（約 113 g）",
+      "紅椒粉 1 小匙",
+      "辣椒醬 1 大匙（可省略）"
+     ]
+    }
+   ],
+   "steps": [
+    "蒜粉、洋蔥粉、煙燻紅椒粉、卡宴、黑胡椒與鹽拌進麵包粉（或分一半到麵粉裡）。準備三個淺盤：麵粉、蛋液、調味麵包粉。",
+    "每條起司依序沾麵粉、蛋液，再用力壓上麵包粉；再沾一次蛋液與麵包粉，讓外層完全包覆、沒有縫隙。",
+    "放在鋪烘焙紙的烤盤上，冷凍 15–30 分鐘至變硬，油炸時起司才不會爆漏。",
+    "厚底鍋或油炸鍋把油加熱到 175°C，冷凍起司條分批炸 3–4 分鐘至深金黃酥脆，放網架瀝油。",
+    "小鍋中小火融化奶油，加蒜末炒 1 分鐘出香，拌入紅糖、蜂蜜、紅椒粉與辣椒醬，小滾 1–2 分鐘至冒泡有光澤。",
+    "溫熱的辣蜂蜜醬大量淋在炸起司條上，立刻上桌。"
+   ],
+   "notes": [],
+   "items": [
+    [
+     "mozzarella",
+     680
+    ],
+    [
+     "flour",
+     125
+    ],
+    [
+     "egg",
+     3
+    ],
+    [
+     "panko",
+     120
+    ],
+    [
+     "garlic-powder",
+     3
+    ],
+    [
+     "onion-powder",
+     3
+    ],
+    [
+     "paprika",
+     5
+    ],
+    [
+     "chili-powder",
+     1
+    ],
+    [
+     "pepper",
+     1.2
+    ],
+    [
+     "salt",
+     1.5
+    ],
+    [
+     "frying-oil",
+     1000
+    ],
+    [
+     "butter",
+     56
+    ],
+    [
+     "garlic",
+     20
+    ],
+    [
+     "brown-sugar",
+     13
+    ],
+    [
+     "honey",
+     113
+    ],
+    [
+     "hot-sauce",
+     15
+    ]
+   ],
+   "addedAt": "2026-12-19"
+  },
+  {
+   "id": "zc-pb-cup-oreo-brownies",
+   "code": "Dg3HB0tIEbf",
+   "title": "花生醬巧克力杯 Oreo 夾心布朗尼",
+   "titleEn": "Peanut Butter Cup & Oreo Stuffed Brownies",
+   "cuisine": "美式",
+   "protein": "甜點",
+   "minutes": 45,
+   "servings": 12,
+   "starch": "low",
+   "equipment": "蒸烤爐",
+   "tag": "烤後需在模中放涼 25–30 分鐘",
+   "info": "備料 15 分｜烹調 25–30 分｜12 個",
+   "ingredientGroups": [
+    {
+     "name": "夾心布朗尼",
+     "items": [
+      "Betty Crocker 軟心布朗尼預拌粉 1 盒（16.3–18.3 oz，約 460–520 g）",
+      "大雞蛋 2 顆",
+      "蔬菜油 1/2 cup（120 ml，或依盒上份量）",
+      "水 2–3 大匙（或依盒上份量）",
+      "Oreo 餅乾 12 片",
+      "一般尺寸 Reese’s 花生醬巧克力杯 12 個，去包裝",
+      "烤盤噴油"
+     ]
+    }
+   ],
+   "steps": [
+    "烤箱預熱 165°C。12 連瑪芬模放紙杯或鋁箔杯，內側薄噴一層油。",
+    "中碗中把預拌粉、雞蛋、油和水攪拌至滑順。",
+    "每個杯底舀 1 大匙麵糊，抹開蓋滿底部。",
+    "每杯平放 1 片 Oreo。花生醬巧克力杯橫切成兩半（或稍微壓扁），放在 Oreo 上。",
+    "剩餘麵糊平均分到 12 杯（每杯約 1.5–2 大匙），完全蓋住花生醬杯並封好。",
+    "以 165°C 烤 25–30 分鐘，至表面完全凝固、霧面並微裂，牙籤插在稍偏離中心處帶出濕潤的濃稠碎屑即可。",
+    "連同熱烤模放涼 25–30 分鐘，讓餘溫把軟心定型，再移到網架完全放涼後撕去紙杯。"
+   ],
+   "notes": [],
+   "items": [
+    [
+     "brownie-mix",
+     1
+    ],
+    [
+     "egg",
+     2
+    ],
+    [
+     "frying-oil",
+     120
+    ],
+    [
+     "oreo",
+     12
+    ],
+    [
+     "reeses-cup",
+     12
+    ]
+   ],
+   "addedAt": "2026-12-19"
+  },
   {
    "id": "zc-chicken-alfredo-wraps",
    "code": "Dg0XPJaoQUI",
@@ -6127,6 +6735,19 @@ export const ZACH_DATA = {
     "zc-chicken-shawarma-wraps"
    ],
    "note": "首次匯入：Instagram 全部 569 篇貼文中，附完整份量的 47 道食譜。"
+  },
+  {
+   "weekOf": "2026-12-14",
+   "checkedAt": "2026-12-19",
+   "kind": "weekly",
+   "added": [
+    "zc-chopped-cheese",
+    "zc-turtle-chips-tiramisu-cups",
+    "zc-hot-honey-mac-cheese",
+    "zc-hot-honey-mozzarella-sticks",
+    "zc-pb-cup-oreo-brownies"
+   ],
+   "note": ""
   }
  ]
 };
